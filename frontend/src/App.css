@@ -1,0 +1,8 @@
+/* Keep styles specific to the #root structure of the application i.e. the layout*/
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
